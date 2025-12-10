@@ -1,0 +1,11 @@
+version: "1.60"
+run:
+  timeout: 2m
+linters:
+  enable:
+    - govet
+    - staticcheck
+    - gosimple
+    - ineffassign
+    - unused
+    - errcheck
